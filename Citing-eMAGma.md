@@ -1,5 +1,3 @@
-## Citing eMAGma
-
 To cite the eMAGma package, please use the following:
 
 Joshua Maglione and James B. Wilson, _Experimental Multilinear Algebra Group (eMAGma)_, version 2.0, GitHub, 2018. Contributions from Peter A. Brooksbank, (https://github.com/algeboy/eMAGma).
