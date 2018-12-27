@@ -1,5 +1,5 @@
 1. [Home](Home)
-    1. [Citing eMAGma](CitingeMAGma)
+    1. [Citing eMAGma](Citing-eMAGma)
     2. [Overview](Overview)
     3. [Printing and Version](PrintingandVersion)
 1. [Tensors](Tensors)
