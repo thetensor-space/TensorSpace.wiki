@@ -1,6 +1,6 @@
 To cite the TensorSpace package, please use the following:
 
-Joshua Maglione and James B. Wilson, _TensorSpace by the Experimental Multilinear Algebra Group_, version 2.0, GitHub, 2018. Contributions from Peter A. Brooksbank, (https://algeboy.github.com/TensorSpace).
+Joshua Maglione and James B. Wilson, _TensorSpace by the Experimental Multilinear Algebra Group_, version 2.0, GitHub, 2018. Contributions from Peter A. Brooksbank, (https://algeboy.github.io/TensorSpace).
 
 
 For a BibTeX style bibliography entry please use:
@@ -12,7 +12,7 @@ For a BibTeX style bibliography entry please use:
       year={2018},
    edition={version 2.0},
       note={Contributions from Peter A. Brooksbank, 
-        \texttt{https://algeboy.github.com/TensorSpace}},
+        \texttt{https://algeboy.github.io/TensorSpace}},
 }
 ```
 
@@ -27,6 +27,6 @@ For an AMSRefs style bibliography entry please use:
    year={2018},
    edition={version 2.0},
    note={Contributions from Peter A. Brooksbank, 
-     \texttt{https://algeboy.github.com/TensorSpace}},
+     \texttt{https://algeboy.github.io/TensorSpace}},
 }
 ```
