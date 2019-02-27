@@ -1,5 +1,8 @@
-This documentation describes Magma operations with multilinear algebra. Our notation follows (First et al.) closely and can be viewed as companion literature. Wherever possible we follow the conventions in use in physics (Weyl 1950), differential geometry (Lee 2013), and algebra (Landsberg 2012). Necessary categorical formalism is drawn largely from (Wilson 2013). The package covers:
-  1. Tensors and multilinear functions and their associated groups and algebras.
-  2. Spaces of tensors.
-  3. Categories of tensors and tensor spaces.
-  4. Exceptional tensors of octonions and Jordan algebras.
+This wiki is designed to be like documentation for advanced users. It is intended for readers who might want to
+1. understand the actual code better,
+2. contribute to the repo, or
+3. export the ideas into your own language of choice.
+
+If you are looking for the [standard documentation](https://github.com/thetensor-space/TensorSpace/blob/master/doc/TensorSpace.pdf) for TensorSpace, it can be viewed in your browser, and it is located in the repo directory `TensorSpace/doc/TensorSpace.pdf`. 
+
+I plan to go into detail concerning certain parts of the code. 
